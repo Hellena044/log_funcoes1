@@ -10,7 +10,10 @@ function subtrair($a, $b){
 function dividir($a, $b){
     return $a / $b;
     }
+function multiplicar($a, $b){
+    return $a * $b;
+    }
 
-echo "resultado: ", dividir(10,5)
+echo "resultado: ", multiplicar(10,5)
 
 ?>
