@@ -1,6 +1,11 @@
 <?php
 
-//funções em php
-echo "na aula do dia 23/04/2026 eu aprendi a mexer no github/git e desenvolver funções no PHP =D";
+function somar($a, $b, $c){
+    return $a + $b + $c;
+}
+function subtrair($a, $b){
+    return $a - $b;
+}
+echo "resultado: ", subtrair(10,5)
 
 ?>
